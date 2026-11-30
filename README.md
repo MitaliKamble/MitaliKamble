@@ -3,14 +3,14 @@
 
 **I'm a Computer Engineering graduate passionate about building responsive, user-friendly, and scalable web applications. I enjoy solving problems, learning new technologies, and turning ideas into real-world projects.**
 
-Email Me 👉 ✉️ **mitalikamble2005@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **mitalikamble2535@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working on:** Full Stack Web Development projects like LinkSphere, a LinkedIn-inspired professional networking platform.
 - 🌱 **I’m currently learning:** Advanced React.js, Next.js, Node.js, TypeScript, Docker, ML and DevOps.
 - 👯 **I’m looking to collaborate on:** Open-source projects, MERN Stack applications, and innovative web development projects.
 - 🤔 **I’m looking for help with:** Improving my system design, backend development, and building scalable applications.
 - 💬 **Ask me about:** JavaScript, React.js, Next.js, Node.js, Express.js, MongoDB, Redux Toolkit, and Full Stack Development.
-- 📫 **How to reach me:** mitalikamble2005@gmail.com | https://www.linkedin.com/in/mitali-kamble-9ab840319
+- 📫 **How to reach me:** mitalikamble2535@gmail.com | https://www.linkedin.com/in/mitali-kamble-9ab840319
 - 😄 **Pronouns:** Mitali Kamble
 - ⚡ **Fun fact:** I enjoy exploring new technologies and building things that make a difference. 🚀
   
